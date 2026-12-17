@@ -1,4 +1,10 @@
-{
-  "mon_hoc": "python",
-  "trung_binh": 8.0
-}
+[
+  {
+    "mon_hoc": "python",
+    "trung_binh": 8.0
+  },
+  {
+    "mon_hoc": "toan",
+    "trung_binh": 9.0
+  }
+]

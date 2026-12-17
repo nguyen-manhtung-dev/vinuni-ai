@@ -1,4 +1,6 @@
 {
-"mon_hoc":"python",
-"diem":[8,7,9,6,10]
-}
+    "cac_mon": [
+      {"mon_hoc": "python", "diem": [8, 7, 9, 6, 10]},
+      {"mon_hoc": "toan", "diem": [10, 8, 9]}
+    ]
+  }
