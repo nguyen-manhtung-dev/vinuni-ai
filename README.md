@@ -1,6 +1,7 @@
 # vinuni-ai
 
 Repo học tập ôn thi chương trình AI Thực chiến của VinUni, bắt đầu từ tháng 12/2026.
+Mục tiêu: thi đỗ chương trình AI Thực chiến của VinUni vào tháng 5/2027.
 
 ## Nội dung đã học
 
