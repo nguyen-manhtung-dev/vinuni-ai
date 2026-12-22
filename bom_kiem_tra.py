@@ -1,20 +1,39 @@
 import pandas as pd
-import numpy as np
 
-bom = pd.DataFrame({
-    "ma_linh_kien": ["W001", "W002", "W003", "W002", "W005", "W006"],
-    "mau_day": ["do", "den", "xanh", "den", "vang", "trang"],
-    "tiet_dien": [0.5, 0.75, np.nan, 0.75, 1.25, 0.5],
-    "chieu_dai_mm": [450, 320, 280, 320, 1500, 95],
-})
-print("Bảng BOM giả lập:")
+bom = pd.read_csv("bom_du_lieu.csv")
+
+print("Bảng BOM đọc từ file CSV:")
 print(bom)
-
+print("\nSố dòng:", len(bom))
+print("\nKiểu dữ liệu từng cột:")
+print(bom.dtypes)
+trung = bom[bom.duplicated("ma_linh_kien", keep=False)]
 print("\nMã linh kiện bị trùng:")
-print(bom[bom.duplicated("ma_linh_kien", keep=False)])
+print(trung)
 
-print("\nDòng thiếu tiết diện:")
-print(bom[bom["tiet_dien"].isna()])
+thieu = bom[bom[["mau_day", "tiet_dien"]].isna().any(axis=1)]
+print("\nDòng thiếu màu dây hoặc tiết diện:")
+print(thieu)
 
+bat_thuong = bom[(bom["chieu_dai_mm"] > 1000) | (bom["chieu_dai_mm"] < 100)]
 print("\nChiều dài bất thường (trên 1000mm hoặc dưới 100mm):")
-print(bom[(bom["chieu_dai_mm"] > 1000) | (bom["chieu_dai_mm"] < 100)])
+print(bat_thuong)
+def gan_loi(bang, loai):
+    ket_qua = bang.copy()
+    ket_qua["loai_loi"] = loai
+    return ket_qua
+
+bao_cao = pd.concat(
+    [
+        gan_loi(trung, "ma_trung"),
+        gan_loi(thieu, "thieu_du_lieu"),
+        gan_loi(bat_thuong, "chieu_dai_bat_thuong"),
+    ],
+    ignore_index=True,
+)
+
+print("\nBáo cáo lỗi tổng hợp:")
+print(bao_cao)
+
+bao_cao.to_csv("bao_cao_loi.csv", index=False, encoding="utf-8-sig")
+print("\nĐã xuất", len(bao_cao), "dòng lỗi vào bao_cao_loi.csv")

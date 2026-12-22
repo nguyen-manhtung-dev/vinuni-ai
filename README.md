@@ -9,7 +9,8 @@ Mục tiêu: thi đỗ chương trình AI Thực chiến của VinUni vào thán
 - `api_demo.py` — gọi API bằng thư viện requests, xử lý lỗi 404
 - `api_nhieu_nguoi.py` — vòng lặp gọi API lấy danh sách người dùng
 - `du_lieu.py` — NumPy và pandas: mảng số, bảng dữ liệu, lọc và lưu CSV
-- `bom_kiem_tra.py` — kiểm tra bảng BOM giả lập: mã trùng, thiếu dữ liệu, chiều dài bất thường
+- `bom_kiem_tra.py` — đọc BOM giả lập từ CSV, kiểm tra mã trùng/thiếu dữ liệu/chiều dài bất thường, xuất `bao_cao_loi.csv`
+- `bom_lam_sach.py` — chuẩn hoá màu dây, bỏ dòng trùng, tách dòng thiếu dữ liệu, xuất `bom_sach.csv` và `bom_can_kiem_tra.csv`
 ## Công cụ
 
 Python, pip, môi trường ảo .venv, Git và GitHub.
