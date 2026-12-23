@@ -11,6 +11,7 @@ Mục tiêu: thi đỗ chương trình AI Thực chiến của VinUni vào thán
 - `du_lieu.py` — NumPy và pandas: mảng số, bảng dữ liệu, lọc và lưu CSV
 - `bom_kiem_tra.py` — đọc BOM giả lập từ CSV, kiểm tra mã trùng/thiếu dữ liệu/chiều dài bất thường, xuất `bao_cao_loi.csv`
 - `bom_lam_sach.py` — chuẩn hoá màu dây, bỏ dòng trùng, tách dòng thiếu dữ liệu, xuất `bom_sach.csv` và `bom_can_kiem_tra.csv`
+- `bom_sql.py` — SQL cơ bản với SQLite: SELECT, WHERE, ORDER BY, GROUP BY trên bảng BOM sạch
 ## Công cụ
 
 Python, pip, môi trường ảo .venv, Git và GitHub.
