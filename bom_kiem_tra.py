@@ -37,3 +37,16 @@ print(bao_cao)
 
 bao_cao.to_csv("bao_cao_loi.csv", index=False, encoding="utf-8-sig")
 print("\nĐã xuất", len(bao_cao), "dòng lỗi vào bao_cao_loi.csv")
+
+mau_chuan = ["do", "den", "xanh", "vang", "trang"]
+sai_mau = bom[~bom["mau_day"].isin(mau_chuan) & bom["mau_day"].notna()]
+print("\nMàu dây không chuẩn:")
+print(sai_mau)
+
+tiet_dien_chuan = [0.5, 0.75, 1.0, 1.25, 2.0]
+sai_tiet_dien = bom[~bom["tiet_dien"].isin(tiet_dien_chuan) & bom["tiet_dien"].notna()]
+print("\nTiết diện không chuẩn:")
+print(sai_tiet_dien)
+
+print("\nThống kê theo màu dây:")
+print(bom.groupby("mau_day")["chieu_dai_mm"].agg(["count", "mean"]))

@@ -26,3 +26,12 @@ print("\nĐã xuất bom_sach.csv và bom_can_kiem_tra.csv")
 
 print("\nThống kê theo màu dây (bảng sạch):")
 print(sach.groupby("mau_day")["chieu_dai_mm"].agg(["count", "mean"]))
+
+sach["canh_bao"] = ""
+sach.loc[sach["chieu_dai_mm"] > 1000, "canh_bao"] = "qua_dai"
+sach.loc[sach["chieu_dai_mm"] < 100, "canh_bao"] = "qua_ngan"
+print("\nBảng sạch kèm cột cảnh báo:")
+print(sach)
+
+sach.to_csv("bom_sach.csv", index=False, encoding="utf-8-sig")
+print("\nĐã cập nhật bom_sach.csv với cột canh_bao")
