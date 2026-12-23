@@ -18,5 +18,8 @@ hoi("Dây dài trên 500mm, dài nhất trước:",
     "SELECT ma_linh_kien, mau_day, chieu_dai_mm FROM bom WHERE chieu_dai_mm > 500 ORDER BY chieu_dai_mm DESC")
 hoi("Đếm và trung bình theo màu:",
     "SELECT mau_day, COUNT(*) AS so_day, AVG(chieu_dai_mm) AS dai_trung_binh FROM bom GROUP BY mau_day ORDER BY so_day DESC")
-
+hoi("Dây có tiết diện từ 0.75 trở lên, tiết diện lớn nhất trước:",
+    "SELECT ma_linh_kien, tiet_dien FROM bom WHERE tiet_dien >= 0.75 ORDER BY tiet_dien DESC")
+hoi("Tổng chiều dài cả 6 dây:",
+    "SELECT SUM(chieu_dai_mm) AS tong_chieu_dai_mm FROM bom")
 ket_noi.close()
