@@ -36,5 +36,15 @@ hoi("Tổng chiều dài dây theo nhà cung cấp:",
     "ON bom.ma_linh_kien = nha_cung_cap.ma_linh_kien "
     "GROUP BY nha_cung_cap.nha_cung_cap "
     "ORDER BY tong_chieu_dai_mm DESC")
+hoi("Dây giao từ 14 ngày trở lên:",
+    "SELECT bom.ma_linh_kien, nha_cung_cap.nha_cung_cap, nha_cung_cap.thoi_gian_giao_ngay "
+    "FROM bom JOIN nha_cung_cap "
+    "ON bom.ma_linh_kien = nha_cung_cap.ma_linh_kien "
+    "WHERE nha_cung_cap.thoi_gian_giao_ngay >= 14")
+hoi("Linh kiện chưa có nhà cung cấp:",
+    "SELECT bom.ma_linh_kien, bom.mau_day "
+    "FROM bom LEFT JOIN nha_cung_cap "
+    "ON bom.ma_linh_kien = nha_cung_cap.ma_linh_kien "
+    "WHERE nha_cung_cap.nha_cung_cap IS NULL")
 
 ket_noi.close()
