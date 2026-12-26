@@ -12,6 +12,7 @@ Mục tiêu: thi đỗ chương trình AI Thực chiến của VinUni vào thán
 - `bom_kiem_tra.py` — đọc BOM giả lập từ CSV, kiểm tra mã trùng/thiếu dữ liệu/chiều dài bất thường, xuất `bao_cao_loi.csv`
 - `bom_lam_sach.py` — chuẩn hoá màu dây, bỏ dòng trùng, tách dòng thiếu dữ liệu, xuất `bom_sach.csv` và `bom_can_kiem_tra.csv`
 - `bom_sql.py` — SQL cơ bản với SQLite: SELECT, WHERE, ORDER BY, GROUP BY trên bảng BOM sạch
+- `bom_join.py` — SQL JOIN: nối bảng BOM với bảng nhà cung cấp, LEFT JOIN tìm linh kiện chưa có nhà cung cấp, thống kê theo nhà cung cấp
 ## Công cụ
 
 Python, pip, môi trường ảo .venv, Git và GitHub.
