@@ -13,6 +13,9 @@ Mục tiêu: thi đỗ chương trình AI Thực chiến của VinUni vào thán
 - `bom_lam_sach.py` — chuẩn hoá màu dây, bỏ dòng trùng, tách dòng thiếu dữ liệu, xuất `bom_sach.csv` và `bom_can_kiem_tra.csv`
 - `bom_sql.py` — SQL cơ bản với SQLite: SELECT, WHERE, ORDER BY, GROUP BY trên bảng BOM sạch
 - `bom_join.py` — SQL JOIN: nối bảng BOM với bảng nhà cung cấp, LEFT JOIN tìm linh kiện chưa có nhà cung cấp, thống kê theo nhà cung cấp
+- `bom_bieu_do.py` — biểu đồ matplotlib: tổng chiều dài dây theo nhà cung cấp, số dây theo màu
+![Tong chieu dai day theo nha cung cap](bieu_do_nha_cung_cap.png)
+![Chieu dai tung day](bieu_do_chieu_dai.png)
 ## Công cụ
 
 Python, pip, môi trường ảo .venv, Git và GitHub.
