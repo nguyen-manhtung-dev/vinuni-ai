@@ -1,7 +1,27 @@
-# vinuni-ai
+# vinuni-ai — Hành trình chuyển hướng sang lập trình AI
 
-Repo học tập ôn thi chương trình AI Thực chiến của VinUni, bắt đầu từ tháng 12/2026.
-Mục tiêu: thi đỗ chương trình AI Thực chiến của VinUni vào tháng 5/2027.
+Repo này ghi lại quá trình tự học của tôi từ tháng 12/2026, hướng tới
+chương trình AI Thực chiến của VinUni (mốc tháng 5/2027) và công việc
+lập trình AI trong ngành ô tô.
+
+Tôi có nền tảng cao đẳng CNTT và hơn 10 năm thiết kế dây điện ô tô
+(wiring harness). Các bài tập ở đây dùng kinh nghiệm đó: kiểm tra và
+làm sạch dữ liệu BOM giả lập bằng Python, pandas và SQL — toàn bộ dữ
+liệu đều tự tạo, không dùng tài liệu nội bộ của công ty.
+
+## Kết quả nổi bật
+
+- Kiểm tra BOM tự động: phát hiện mã trùng, thiếu màu/tiết diện,
+  chiều dài bất thường, xuất báo cáo lỗi `bao_cao_loi.csv`
+- Làm sạch dữ liệu: chuẩn hoá màu dây, bỏ dòng trùng, tách dòng thiếu
+  ra chờ người kiểm tra thay vì tự điền số
+- Truy vấn SQL (SQLite): thống kê chiều dài dây theo nhà cung cấp,
+  tìm linh kiện chưa có nhà cung cấp bằng LEFT JOIN
+- Biểu đồ matplotlib gắn ngay trong README này
+
+![Tong chieu dai day theo nha cung cap](bieu_do_nha_cung_cap.png)
+
+![Chieu dai tung day](bieu_do_chieu_dai.png)
 
 ## Nội dung đã học
 
