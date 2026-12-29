@@ -1,4 +1,4 @@
-ty_le_loi = 0.1
+ty_le_loi = 0.02
 bat_dung = 0.95
 bao_nham = 0.05
 
