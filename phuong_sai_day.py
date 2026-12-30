@@ -22,3 +22,21 @@ import pandas as pd
 print("pandas May A:", pd.Series(may_a).var())
 # Cùng dữ liệu máy B, tính bằng pandas để so với NumPy ở trên
 print("pandas May B:", pd.Series(may_b).var())
+# Dữ liệu đo chiều dài dây của máy A
+may_a = [498,502,500,497,503,500,499,501,500,500]
+# Dữ liệu đo chiều dài dây của máy B
+may_b = [490,510,495,505,500,488,512,500,493,507]
+# Khởi tạo biến đếm số dây nằm ngoài dung sai
+dem_A = 0
+dem_B = 0
+# Kiểm tra từng dây máy A
+for so in may_a :
+    if abs(so - 500) > 8 :
+        dem_A += 1
+# Kiểm tra từng dây máy B
+for so in may_b :
+    if abs(so - 500) > 8 :
+        dem_B += 1
+# In kết quả
+print("Máy A:", dem_A, "dây nằm ngoài dung sai")
+print("Máy B:", dem_B, "dây nằm ngoài dung sai")

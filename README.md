@@ -37,6 +37,7 @@ liệu đều tự tạo, không dùng tài liệu nội bộ của công ty.
 ![Tong chieu dai day theo nha cung cap](bieu_do_nha_cung_cap.png)
 ![Chieu dai tung day](bieu_do_chieu_dai.png)
 - `bayes_kiem_tra.py` — định lý Bayes qua bài toán kiểm tra chất lượng: máy báo lỗi thì khả năng lỗi thật chỉ 27,9% khi tỷ lệ lỗi nền là 2%
+- `phuong_sai_day.py` — kỳ vọng và phương sai qua số đo chiều dài dây giả lập: hai máy cùng trung bình 500 mm nhưng độ lệch chuẩn 1,67 mm và 7,97 mm
 ## Công cụ
 
 Python, pip, môi trường ảo .venv, Git và GitHub.
